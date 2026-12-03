@@ -1,5 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// 112 of 199 characters: on an exact tie the shorter text places first.
 const pitch =
   "Vampires: you kept eternal youth for 400 years, do not let UV age you by lunch. SPF Eternal keeps forever at 29.";
 
