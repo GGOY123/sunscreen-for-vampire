@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// 84 of 199 characters: on an exact tie the shorter text places first.
+// 84 of 199 characters: on an exact tie, the shorter text places first.
 const pitch =
   "Vampires: forever is a long time to look sunburned. SPF Eternal keeps forever at 29.";
 
